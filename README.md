@@ -3,8 +3,8 @@
 🚀 How to Run
 
 1. Clone the repository
-     git clone <repo-url>
-     cd <repo-folder>
+     git clone https://github.com/tharindurashmika/store-management-python-viktor
+     cd store-management-python-viktor
 2. Run the example
      python main.py
 
